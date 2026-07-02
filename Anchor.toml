@@ -12,8 +12,9 @@ first_token = "GB1n8Jyyg6CZTFk6bob7eMncECKNSRLBS11xLTKpmciA"
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
 test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 tests/**/*.ts"
+mint-flow = "yarn run ts-node scripts/mint-flow.ts"
